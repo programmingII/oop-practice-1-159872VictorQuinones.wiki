@@ -3,48 +3,61 @@
 PARADIGMA DE PROGRAMACIÓN:
 
 -Programación imperativa o por procedimientos:
-es el más usado en general, se basa en dar instrucciones al ordenador de como hacer las cosas en forma de algoritmos. La programación imperativa es la más usada y la más antigua, el ejemplo principal es el lenguaje de máquina. Ejemplos de lenguajes puros de este paradigma serían el C, BASIC o Pascal.
+La programación imperativa es uno de los paradigmas de programación de computadoras más generales, que describe la programación en términos del estado del programa y sentencias que cambian dicho estado. Los programas imperativos son un conjunto de instrucciones que le indican al computador cómo realizar una tarea, de la misma manera que el modo imperativo en los lenguajes naturales humanos le dice qué hacer al interlocutor.
 
 -Programación orientada a objetos: 
-está basada en el imperativo, pero encapsula elementos denominados objetos que incluyen tanto variables como funciones. Está representado por C++, C#, Java o Python entre otros, pero el más representativo sería el Smalltalk que está completamente orientado a objetos.
-
--Programación dinámica: 
-está definida como el proceso de romper problemas en partes pequeñas para analizarlos y resolverlos de forma lo más cercana al óptimo, busca resolver problemas en O(n) sin usar por tanto métodos recursivos. Este paradigma está más basado en el modo de realizar los algoritmos, por lo que se puede usar con cualquier lenguaje imperativo.
-
--Programación dirigida por eventos: 
-la programación dirigida por eventos es un paradigma de programación en el que tanto la estructura como la ejecución de los programas van determinados por los sucesos que ocurran en el sistema, definidos por el usuario o que ellos mismos provoquen.
-
--Programación declarativa: 
-está basado en describir el problema declarando propiedades y reglas que deben cumplirse, en lugar de instrucciones. Hay lenguajes para la programación funcional, la programación lógica, o la combinación lógico-funcional. Unos de los primeros lenguajes funcionales fueron Lisp y Prolog.
+es un paradigma de programación que viene a innovar la forma de obtener resultados. Los objetos manipulan los datos de entrada para la obtención de datos de salida específicos, donde cada objeto ofrece una funcionalidad especial.
+Muchos de los objetos pre diseñados de los lenguajes de programación actuales permiten la agrupación en bibliotecas o librerías, sin embargo, muchos de estos lenguajes permiten al usuario la creación de sus propias bibliotecas.
+Está basada en varias técnicas, incluyendo herencia, cohesión, abstracción, polimorfismo, acoplamiento y encapsulamiento.
 
 -Programación funcional: 
-basada en la definición los predicados y es de corte más matemático, está representado por Scheme (una variante de Lisp) o Haskell. Python también representa este paradigma. 1​
+la programación funcional es un paradigma de programación declarativa basado en el uso de funciones matemáticas, en contraste con la programación imperativa, que enfatiza los cambios de estado mediante la mutación de variables.1 La programación funcional tiene sus raíces en el cálculo lambda, un sistema formal desarrollado en los años 1930 para investigar la definición de función, la aplicación de las funciones y la recursión. Muchos lenguajes de programación funcionales pueden ser vistos como elaboraciones del cálculo lambda.
 
 -Programación lógica: 
-basado en la definición de relaciones lógicas, está representado por Prolog.
+La programación lógica es un tipo de paradigmas de programación dentro del paradigma de programación declarativa. El resto de los subparadigmas de programación dentro de la programación declarativa son: programación funcional, programación con restricciones, programas DSL (de dominio específico) e híbridos. La programación funcional se basa en el concepto de función (que no es más que una evolución de los predicados), de corte más matemático. La programación lógica gira en torno al concepto de predicado, o relación entre elementos.
 
--Programación con restricciones: 
-similar a la lógica usando ecuaciones. Casi todos los lenguajes son variantes del Prolog.
 
--Programación multiparadigma: 
-es el uso de dos o más paradigmas dentro de un programa. El lenguaje Lisp se considera multiparadigma. Al igual que Python, que es orientado a objetos, reflexivo, imperativo y funcional.1​
+*PROGRAMACIÓN ORIENTADA A OBJETOS 
 
--Programación reactiva: 
-Este paradigma se basa en la declaración de una serie de objetos emisores de eventos asíncronos y otra serie de objetos que se "suscriben" a los primeros (es decir, quedan a la escucha de la emisión de eventos de estos) y *reaccionan* a los valores que reciben. Es muy común usar la librería Rx de Microsoft (Acrónimo de Reactive Extensions), disponible para múltiples lenguajes de programación.
+- ¿Qué es la POO?
+es un paradigma de programación que usa objetos y sus interacciones para diseñar aplicaciones y programas de computadora. Está basado en varias técnicas, incluyendo herencia, modularidad, polimorfismo, y encapsulamiento. 
+Explicación: https://www.youtube.com/watch?v=Nka4JSBgf7I
 
--Abstracción:
--Clases:
--Objetos:
--Métodos:
--Encapsulamiento:
--Polimorfismo:
--herencia:
+-CONCEPTOS BASICOS 
+
+--Objeto:
+Ente abstracto que posee características y comportamiento 
+
+---atributos:
+Características que aplican al objeto solo en el caso en que el sea visible en pantalla por el usuario; entonces sus atributos son el aspecto que refleja, tanto en color, tamaño, posición, si está o no habilitado.
+
+--Clase:
+Descripción de objeto. Consta de una serie de métodos y datos que resumen las características de este objeto. Definir clases permite trabajar con código reutilizable. Puesto que desde una clase se puede crear una instancia y así reutilizar el código escrito para este si tener que volver a escribir el código para la instancia. 
+
+--método:
+Son aquellas funciones que permite efectuar el objeto y que nos rinden algún tipo de servicio durante el transcurso del programa.
+Determinan a su vez como va a responder el objeto cuando recibe un mensaje.
+-PARADIGMAS DE (POO)
+
+--Abstracción:
+Expresa las características esenciales de un objeto, las cuales distinguen al objeto de los demás.
+
+--Polimorfismo:
+Es la capacidad que tienen los objetos de una clase de responder al mismo mensaje o evento en función de los parámetros utilizados durante su invocación.
+Capacidad de un objeto de tomar muchas formas
+
+--Herencia: 
+Es una propiedad que permite que los objetos sean creados a partir de otros ya existentes, obteniendo características (métodos y atributos) similares a los ya existentes.
+
+--Encapsulamiento:
+se denomina encapsulamiento al ocultamiento del estado, es decir, de los datos miembro de un objeto de manera que solo se pueda cambiar mediante las operaciones definidas para ese objeto.
+
 -Block chain:
 -Big data:
 -Data science:
 -Machine learning:
 -Internet of things:
--ABC de programacion:
+-ABC de programación:
 -4P de software:
 -Deep learning:
 -IBM:
@@ -91,8 +104,4 @@ mas información:
 https://ingenieriaticelaya.files.wordpress.com/2014/09/manejo-de-memoria.pdf
 
 
-paradigma de programación orientada a objetos 
-Abstracción:
-Polimorfismo:
-Herencia:
-Encapsulamiento:
+
