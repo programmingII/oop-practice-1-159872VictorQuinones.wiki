@@ -1,6 +1,6 @@
 ----*PROGRAMACIÓN*------
 
-PARADIGMA DE PROGRAMACIÓN:
+**PARADIGMA DE PROGRAMACIÓN:**
 
 -Programación imperativa o por procedimientos:
 La programación imperativa es uno de los paradigmas de programación de computadoras más generales, que describe la programación en términos del estado del programa y sentencias que cambian dicho estado. Los programas imperativos son un conjunto de instrucciones que le indican al computador cómo realizar una tarea, de la misma manera que el modo imperativo en los lenguajes naturales humanos le dice qué hacer al interlocutor.
